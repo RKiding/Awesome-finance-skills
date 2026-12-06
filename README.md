@@ -91,6 +91,8 @@ For a **complete autonomous financial analysis framework**, check out:
 
 **[DeepEar →](https://github.com/RKiding/AlphaEar)**
 
+- [valr-south-africa-markets-mcp](https://www.mcpstamp.com/free-servers/valr-south-africa-markets-mcp/) - Open-source MCP server for live VALR FSCA-licensed ZAR spot market tickers, order books, and trades.
+
 ---
 
 <a name="中文"></a>
