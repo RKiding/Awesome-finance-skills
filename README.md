@@ -63,6 +63,7 @@ cp -r Awesome-finance-skills/skills/* ~/.config/opencode/skills/
 | **alphaear-logic-visualizer** | Transmission chain diagrams | Draw.io XML output |
 | **alphaear-reporter** | Professional report generation | Plan → Write → Edit → Chart |
 | **alphaear-search** | Web search & local RAG | Jina / DDG / Baidu |
+| **caibaoct-ashare** | China A-Share statutory financial forensics & commodity spreads | 5,580+ SSE/SZSE/BSE audit redlines, TTM cashflow, zero API key |
 
 ---
 
@@ -147,6 +148,7 @@ cp -r Awesome-finance-skills/skills/* ~/.config/opencode/skills/
 | **alphaear-logic-visualizer** | 传导链路图生成 | 输出 Draw.io XML |
 | **alphaear-reporter** | 专业研报生成 | 规划 → 撰写 → 编辑 → 图表 |
 | **alphaear-search** | 全网搜索与本地 RAG | 支持 Jina / DDG / 百度 |
+| **caibaoct-ashare** | A股公开法定财报排雷与周期商品期货双口径价差 | 5,580+ 沪深北硬红线核查、TTM 现金流分位、免 API Key |
 
 ---
 
