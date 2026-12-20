@@ -63,6 +63,7 @@ cp -r Awesome-finance-skills/skills/* ~/.config/opencode/skills/
 | **alphaear-logic-visualizer** | Transmission chain diagrams | Draw.io XML output |
 | **alphaear-reporter** | Professional report generation | Plan → Write → Edit → Chart |
 | **alphaear-search** | Web search & local RAG | Jina / DDG / Baidu |
+| **[eu-einvoicing](https://github.com/francis-lhj1994/eu-einvoice-skill)** | European EN 16931 e-invoicing, EU VAT (`UStVA`/`CA3`/`BTW`), GoBD audit & SEPA treasury (`pain.001` / `camt.053`) | XRechnung, Factur-X PDF/A-3b, 381 Credit Notes, DATEV/FEC & 11-tool MCP (`levelpdf.com/mcp`) |
 
 ---
 
@@ -147,6 +148,7 @@ cp -r Awesome-finance-skills/skills/* ~/.config/opencode/skills/
 | **alphaear-logic-visualizer** | 传导链路图生成 | 输出 Draw.io XML |
 | **alphaear-reporter** | 专业研报生成 | 规划 → 撰写 → 编辑 → 图表 |
 | **alphaear-search** | 全网搜索与本地 RAG | 支持 Jina / DDG / 百度 |
+| **[eu-einvoicing](https://github.com/francis-lhj1994/eu-einvoice-skill)** | 欧洲 EN 16931 电子发票、欧盟增值税申报 (`UStVA`/`CA3`/`BTW`) 与 SEPA 银行对账 (`pain.001` / `camt.053`) | XRechnung、Factur-X PDF/A-3b、381 红字冲销、DATEV/FEC 导出及 11 工具无状态 MCP (`levelpdf.com/mcp`) |
 
 ---
 
